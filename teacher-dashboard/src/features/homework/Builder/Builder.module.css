@@ -1,0 +1,13 @@
+.wrap{display:grid;grid-template-columns:260px 1fr;min-height:480px}
+.sidebar{background:linear-gradient(180deg,#fff,#f7faff);border-right:1px solid rgba(0,0,0,.06);padding:12px;overflow:auto}
+.item{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;cursor:pointer;transition:transform var(--anim-fast) ease, background var(--anim-fast) ease}
+.item:hover{transform:translateX(2px);background:rgba(0,0,0,.04)}
+.badge{background:var(--color-accent);color:#5a4a00;font-weight:700;font-size:12px;border-radius:999px;padding:2px 8px}
+.main{display:grid;grid-template-rows:1fr auto;padding:16px}
+.editor{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.question{grid-column:1/-1}
+.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.answer{padding:12px;border:1px solid rgba(0,0,0,.08);border-radius:12px}
+.bottom{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid rgba(0,0,0,.06)}
+.bgPreview{width:80px;height:48px;border-radius:12px;box-shadow:var(--shadow-sm)}
+@media(max-width: 960px){.wrap{grid-template-columns:1fr}.editor{grid-template-columns:1fr}.answers{grid-template-columns:1fr}}

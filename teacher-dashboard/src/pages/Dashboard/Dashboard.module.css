@@ -1,0 +1,5 @@
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.card{grid-column: span 4;background:var(--color-surface);border-radius:20px;box-shadow:var(--shadow-md);padding:20px}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.kpi{font-size:28px;font-weight:800}
+@media(max-width: 960px){.card{grid-column: span 12}}

@@ -1,0 +1,6 @@
+.toolbar{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:var(--color-surface);border-radius:16px;box-shadow:var(--shadow-sm);padding:14px;display:flex;flex-direction:column;gap:8px;transition:transform var(--anim-fast) ease, box-shadow var(--anim-fast) ease}
+.card:hover{transform:translateY(-2px) scale(1.01);box-shadow:var(--shadow-md)}
+.thumb{height:130px;border-radius:12px;background:linear-gradient(135deg,#eaf1ff,#fff4d1)}
+.title{font-weight:700}

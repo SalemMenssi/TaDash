@@ -1,0 +1,5 @@
+.row{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 16px;background:#fff;border-radius:12px;box-shadow:var(--shadow-sm)}
+.list{display:flex;flex-direction:column;gap:12px}
+.badge{padding:4px 8px;border-radius:999px;background:rgba(0,0,0,.06)}
+.lesson{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px dashed rgba(0,0,0,.08);border-radius:12px}
+.drag{cursor:grab}

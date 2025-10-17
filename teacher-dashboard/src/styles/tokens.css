@@ -1,0 +1,67 @@
+:root{
+  /* Palette */
+  --color-primary: #5b8cff;
+  --color-primary-600: #4977ef;
+  --color-accent: #ffd54a;
+  --color-bg: #f7faff;
+  --color-surface: #ffffff;
+  --color-surface-2: #f1f5ff;
+  --color-text: #1f2b3a;
+  --color-muted: #6b7a90;
+  --color-success: #3ac17e;
+  --color-danger: #ff6b6b;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(28,62,126,0.08);
+  --shadow-md: 0 10px 25px rgba(28,62,126,0.12);
+  --shadow-lg: 0 25px 50px rgba(28,62,126,0.15);
+
+  /* Animation */
+  --anim-fast: 150ms;
+  --anim-normal: 250ms;
+  --anim-slow: 450ms;
+}
+
+/* Gradients */
+.bg-gradient{
+  background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(240,246,255,0.9) 100%),
+              radial-gradient(1200px 500px at 100% -20%, rgba(91,140,255,0.15), transparent 60%),
+              radial-gradient(1000px 400px at -20% 20%, rgba(255,213,74,0.15), transparent 60%);
+}
+
+/* Global motions */
+@keyframes fadeInUp{
+  from{opacity:0; transform:translateY(10px)}
+  to{opacity:1; transform:translateY(0)}
+}
+@keyframes slideIn{
+  from{transform:translateX(-12px); opacity:0}
+  to{transform:translateX(0); opacity:1}
+}
+@keyframes float{
+  0%{ transform: translateY(0)}
+  50%{ transform: translateY(-4px)}
+  100%{ transform: translateY(0)}
+}
+.modal-enter{ animation: fadeInUp var(--anim-slow) ease forwards }
+.card-float{ animation: float 4s ease-in-out infinite }
+
+.smooth {
+  transition: all var(--anim-normal) ease;
+}

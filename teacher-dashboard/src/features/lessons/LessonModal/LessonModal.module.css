@@ -1,0 +1,5 @@
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:20px}
+.full{grid-column:1/-1}
+.typeTabs{display:flex;gap:8px;margin-bottom:8px}
+.tab{padding:8px 12px;border-radius:10px;border:1px solid rgba(0,0,0,.08);cursor:pointer}
+.tab.active{background:var(--color-primary);color:#fff;box-shadow:0 6px 16px rgba(91,140,255,.28)}

@@ -1,0 +1,10 @@
+.sidebar{padding:20px;display:flex;flex-direction:column;gap:8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.nav{display:flex;flex-direction:column;margin-top:16px}
+.link{padding:10px 12px;border-radius:12px;color:var(--color-muted);transition:background var(--anim-fast) ease,color var(--anim-fast) ease}
+.link:hover{background:rgba(0,0,0,.04);color:var(--color-text)}
+.active{background:var(--color-primary);color:#fff;box-shadow:0 8px 16px rgba(91,140,255,.28)}
+.header{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.search{flex:1;max-width:420px}
+.main{padding:24px}
+.page{animation:slideIn .35s ease}

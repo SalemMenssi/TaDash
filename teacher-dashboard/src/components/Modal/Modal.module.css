@@ -1,0 +1,7 @@
+.backdrop{position:fixed;inset:0;display:grid;place-items:center;background:rgba(14,23,43,.28);animation:fadeIn .25s ease forwards}
+.dialog{width:min(920px,94vw);max-height:86vh;background:#fff;border-radius:20px;box-shadow:var(--shadow-lg);display:flex;flex-direction:column;overflow:hidden;animation:fadeInUp .36s ease}
+.header{padding:16px 20px;border-bottom:1px solid rgba(0,0,0,.06);display:flex;align-items:center;justify-content:space-between}
+.body{padding:0;overflow:auto}
+.footer{padding:16px 20px;border-top:1px solid rgba(0,0,0,.06);display:flex;gap:12px;justify-content:flex-end}
+
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
